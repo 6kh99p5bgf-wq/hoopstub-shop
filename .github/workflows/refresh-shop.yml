@@ -1,0 +1,24 @@
+name: Refresh shop
+on:
+  schedule:
+    - cron: "0 9 * * *"     # every day, 09:00 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build shop.json
+        env:
+          IMPACT_ACCOUNT_SID: ${{ secrets.IMPACT_ACCOUNT_SID }}
+          IMPACT_AUTH_TOKEN: ${{ secrets.IMPACT_AUTH_TOKEN }}
+        run: python3 refresh_shop.py --out docs/shop.json
+      - name: Commit changes
+        run: |
+          git config user.name "shop-refresh"
+          git config user.email "shop-refresh@users.noreply.github.com"
+          git add docs/shop.json
+          git diff --cached --quiet || git commit -m "Refresh shop.json"
+          git push
