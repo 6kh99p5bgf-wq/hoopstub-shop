@@ -1,0 +1,9 @@
+{"Items":[
+{"Id":"1_a","CampaignName":"Fanatics","Manufacturer":"Fanatics","Name":"Women's Fanatics White Las Vegas Aces WNBA Jersey T-Shirt","Currency":"USD","StockAvailability":"InStock","CurrentPrice":"44.79","OriginalPrice":"55.99","Url":"https://example.test/track/a","ImageUrl":"https://example.test/a.jpg"},
+{"Id":"1_b","CampaignName":"Fanatics","Manufacturer":"Fanatics","Name":"Unisex Fanatics Cream Las Vegas Aces 2025 WNBA Finals Champions Long Sleeve","Currency":"USD","StockAvailability":"InStock","CurrentPrice":"46.79","OriginalPrice":"72.99","Url":"https://example.test/track/b","ImageUrl":"https://example.test/b.jpg"},
+{"Id":"1_c","CampaignName":"Fanatics","Manufacturer":"Fanatics","Name":"Men's Fanatics Black Seattle Storm WNBA Relaxed T-Shirt","Currency":"CAD","StockAvailability":"InStock","CurrentPrice":"46.14","Url":"https://example.test/track/c","ImageUrl":"https://example.test/c.jpg"},
+{"Id":"1_d","CampaignName":"Fanatics","Manufacturer":"Fanatics","Name":"Youth Fanatics Seattle Storm WNBA Hoodie","Currency":"USD","StockAvailability":"OutOfStock","CurrentPrice":"40.00","Url":"https://example.test/track/d","ImageUrl":"https://example.test/d.jpg"},
+{"Id":"1_e","CampaignName":"Other Shop","Manufacturer":"Other","Name":"Seattle Storm WNBA Cap","Currency":"USD","StockAvailability":"InStock","CurrentPrice":"20.00","Url":"https://example.test/track/e","ImageUrl":"https://example.test/e.jpg"},
+{"Id":"1_f","CampaignName":"Fanatics","Manufacturer":"Fanatics","Name":"Seattle Storm WNBA Cap","Currency":"USD","StockAvailability":"InStock","CurrentPrice":"29.99","Url":"https://example.test/track/f","ImageUrl":"https://example.test/f.jpg"},
+{"Id":"1_g","CampaignName":"Fanatics","Manufacturer":"Fanatics","Name":"Seattle Storm WNBA Cap","Currency":"USD","StockAvailability":"InStock","CurrentPrice":"29.99","Url":"https://example.test/track/g","ImageUrl":"https://example.test/g.jpg"}
+]}
