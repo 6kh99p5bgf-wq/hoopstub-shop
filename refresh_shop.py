@@ -40,6 +40,7 @@ def get(path, params, sid, token):
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503) and attempt < 3:
                 time.sleep(5 * (attempt + 1)); continue
+            print(f"HTTP {e.code}: {e.read()[:300]!r}", file=sys.stderr)
             raise
 
 
@@ -115,7 +116,8 @@ def main():
     if a.sample:
         raw = json.load(open(a.sample))["Items"]
     else:
-        sid, token = os.environ.get("IMPACT_ACCOUNT_SID"), os.environ.get("IMPACT_AUTH_TOKEN")
+        sid, token = (os.environ.get("IMPACT_ACCOUNT_SID") or "").strip(), (os.environ.get("IMPACT_AUTH_TOKEN") or "").strip()
+        print(f"credential lengths: sid={len(sid)} token={len(token)}", file=sys.stderr)
         if not sid or not token:
             sys.exit("Set IMPACT_ACCOUNT_SID and IMPACT_AUTH_TOKEN")
         raw = fetch_items(sid, token)
