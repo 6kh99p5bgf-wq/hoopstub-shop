@@ -118,6 +118,9 @@ def main():
     else:
         sid, token = (os.environ.get("IMPACT_ACCOUNT_SID") or "").strip(), (os.environ.get("IMPACT_AUTH_TOKEN") or "").strip()
         print(f"credential lengths: sid={len(sid)} token={len(token)}", file=sys.stderr)
+        # Shape checks only; never prints the values themselves.
+        print(f"checks: same_value={sid == token} sid_starts_IR={sid.startswith('IR')} "
+              f"token_starts_IR={token.startswith('IR')} token_has_url={'://' in token or '.com' in token}", file=sys.stderr)
         if not sid or not token:
             sys.exit("Set IMPACT_ACCOUNT_SID and IMPACT_AUTH_TOKEN")
         raw = fetch_items(sid, token)
