@@ -19,8 +19,8 @@ MAX_PAGES = 15         # per search keyword
 
 # ESPN scoreboard abbreviations used by the app -> words that identify the team in a product name
 TEAMS = {
-    "ATL": ["Atlanta Dream"], "CHI": ["Chicago Sky"], "CON": ["Connecticut Sun"],
-    "DAL": ["Dallas Wings"], "GS": ["Golden State Valkyries"], "IND": ["Indiana Fever"],
+    "ATL": ["Atlanta Dream"], "CHI": ["Chicago Sky"], 
+    "DAL": ["Dallas Wings"], "GS": ["Golden State Valkyries"], "HOU": ["Houston Comets"], "IND": ["Indiana Fever"],
     "LV": ["Las Vegas Aces"], "LA": ["Los Angeles Sparks"], "MIN": ["Minnesota Lynx"],
     "NY": ["New York Liberty"], "PHX": ["Phoenix Mercury"], "POR": ["Portland Fire"],
     "SEA": ["Seattle Storm"], "TOR": ["Toronto Tempo"], "WSH": ["Washington Mystics"],
